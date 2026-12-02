@@ -15,3 +15,9 @@ A sample web application created to demonstrate Git and GitHub workflows.
 - CSS
 - Python
 - Git and GitHub
+## Team Workflow
+
+This project demonstrates a simple team workflow using Git and GitHub.
+
+Feature branches are used to develop login and registration pages separately.
+Both feature branches are merged into the development branch.
